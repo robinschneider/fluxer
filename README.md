@@ -22,7 +22,7 @@ Fluxer is a **free and open source instant messaging and VoIP platform** for fri
 
 ## Quick links
 
-- [Self-hosting guide](https://docs.fluxer.app/self-hosting)
+- [Self-hosting guide](https://docs.fluxer.app/self_hosting)
 - [Documentation](https://docs.fluxer.app)
 - [Donate to support development](https://fluxer.app/donate)
 - [Security](https://fluxer.app/security)
@@ -49,7 +49,7 @@ Fluxer is a **free and open source instant messaging and VoIP platform** for fri
 ## Self-hosting
 
 > [!NOTE]
-> New to Fluxer? Follow the [self-hosting guide](https://docs.fluxer.app/self-hosting) for step-by-step setup instructions.
+> New to Fluxer? Follow the [self-hosting guide](https://docs.fluxer.app/self_hosting) for step-by-step setup instructions.
 
 TBD
 
